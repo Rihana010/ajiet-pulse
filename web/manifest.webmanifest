@@ -1,0 +1,27 @@
+{
+  "name": "AJIET Pulse — Parent App",
+  "short_name": "AJIET Pulse",
+  "description": "Attendance, CIE marks, timetable, mentor feedback and notices for parents of A J Institute of Engineering and Technology, Mangaluru.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#65040F",
+  "theme_color": "#65040F",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Attendance", "short_name": "Attendance", "url": "/#/attendance" },
+    { "name": "Academics", "short_name": "Marks", "url": "/#/academics" },
+    { "name": "Notices", "short_name": "Notices", "url": "/#/notices" }
+  ],
+  "prefer_related_applications": false
+}

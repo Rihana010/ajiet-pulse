@@ -1,0 +1,86 @@
+AJIET PULSE - HOW TO RUN IT ON YOUR COMPUTER
+============================================
+
+This is a parent app for A J Institute of Engineering and Technology.
+A parent signs in with a phone number and sees their child's attendance,
+marks, timetable, teacher remarks and notices. A second page lets teachers
+enter that data.
+
+You do NOT need any coding software. You only need Python (free).
+
+------------------------------------------------------------
+WINDOWS
+------------------------------------------------------------
+1. Install Python (one time)
+   - Go to https://www.python.org/downloads/
+   - Download Python for Windows and run the installer
+   - IMPORTANT: tick the box "Add python.exe to PATH" at the bottom
+   - Click Install, then close the installer
+
+2. Unzip this folder somewhere simple, e.g. Desktop
+
+3. Open the unzipped folder and DOUBLE-CLICK:   run.bat
+   (a black window opens - this is the app "server". Leave it open.)
+
+4. Open your browser (Chrome/Edge) and go to:
+        http://localhost:8000
+
+   That is the PARENT APP.
+   The TEACHER page is:
+        http://localhost:8000/admin
+
+------------------------------------------------------------
+MAC / LINUX
+------------------------------------------------------------
+1. Open Terminal, go into this folder:
+        cd ~/Desktop/ajiet-pulse
+
+2. Run these two lines:
+        python3 server/seed.py
+        ./run.sh
+
+3. Open http://localhost:8000 in your browser.
+
+------------------------------------------------------------
+HOW TO LOG IN
+------------------------------------------------------------
+Parent:
+  phone number -> 9845012345
+  click "Send OTP"
+  the code appears on screen in a yellow box -> click "Use it"
+  click "Verify & continue"
+
+Teacher (marks attendance, enters marks, publishes notices):
+  open http://localhost:8000/admin
+  staff ID -> AJ-FAC-124
+  password -> ajiet@123
+
+Principal (sees everything):
+  staff ID -> AJ-FAC-101   password -> ajiet@123
+
+------------------------------------------------------------
+HOW TO OPEN IT ON YOUR PHONE (same Wi-Fi)
+------------------------------------------------------------
+1. Keep the black window running on the laptop.
+2. Find your laptop's IP address:
+     Windows: open Command Prompt, type  ipconfig
+              look for "IPv4 Address", something like 192.168.1.5
+     Mac:     System Settings > Wi-Fi > Details
+3. On the phone browser, open:   http://192.168.1.5:8000
+   (use your own number)
+4. Chrome menu (three dots) > "Add to Home screen" -> it installs like an app.
+
+------------------------------------------------------------
+USEFUL THINGS TO KNOW
+------------------------------------------------------------
+- The students, marks, fees and notices inside are SAMPLE data I generated,
+  not real AJIET records.
+- To reset everything back to fresh sample data:
+      python server/seed.py     (Windows)
+      python3 server/seed.py    (Mac)
+- To stop the app: press Ctrl+C in the black window (or just close it).
+- Everything is stored in one file:  data/ajiet.db
+- Nothing is sent anywhere. It runs only on your computer.
+
+Read README.md for the full technical detail, and docs/ for the proposal,
+deployment and roadmap documents.
