@@ -208,3 +208,6 @@ This project therefore takes the honest route: it reproduces the **feature set**
 described on InPulse's public Play listing, re-thought for AJIET and for VTU's
 academic rules, with an interface designed from scratch. Nothing is copied from
 the InPulse binary.
+
+### Built by [@Rihana010](https://github.com/Rihana010)
+> *"If the college won't build an app, I'll do it myself."* — Born out of my own frustration with the lack of a college app.
